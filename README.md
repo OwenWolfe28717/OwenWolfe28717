@@ -1,16 +1,29 @@
-## Hi there 👋
+# Hello world, I'm OwenWolfe28717 📚
 
-<!--
-**OwenWolfe28717/OwenWolfe28717** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Open-source maintainer · Latvian & Arabic
 
-Here are some ideas to get you started:
+I'm a open-source maintainer. Building cool things on the internet. Writing from Santa Monica USA.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## About me
+
+- 🗣️ Native Russian, fluent German
+- ⚡ Loves blogging and piano
+- 🌱 Learning Ukrainian and Hungarian
+
+## Curious about
+
+- debugging
+- distributed systems
+
+## Daily drivers
+
+- JavaScript & React
+- C#
+- TypeScript, React & Node.js
+- Bash
+- JavaScript
+- Elixir
+
+## Off the clock
+
+- ⚡ I name my servers after Greek gods.
